@@ -14,7 +14,7 @@
 
 | 구분 | 사용 기술 |
 |---|---|
-| Front-end | React, CesiumJS, Turf.js, SunCalc, Vite |
+| Front-end | React, CesiumJS, Turf.js, SunCalc |
 | Back-end | Java 17, Spring Boot, Spring Security, JWT, JPA |
 | Database | PostgreSQL, PostGIS |
 | 데이터 가공 | pg2b3dm (3D Tiles 생성) |
@@ -30,3 +30,7 @@
 | 그림자 | 직접 계산한 도형에서 Cesium 그림자 맵으로 변경 |
 
 자세한 내용은 [CoolRoute 성능 최적화 정리](CoolRoute%20%EC%84%B1%EB%8A%A5%20%EC%B5%9C%EC%A0%81%ED%99%94%20%EC%A0%95%EB%A6%AC_%EC%B5%9C%EC%A2%85.md)에서 볼 수 있습니다.
+
+## 화면
+
+![서울 3D 건물과 그림자를 보여주는 CoolRoute 화면](docs/main.webp)
